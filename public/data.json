@@ -1,389 +1,149 @@
 {
-    "biography": {
-        "name": "Misha",
-        "title": "Principal Engineer · Software Architect · Tech Lead",
-        "location": "California, USA",
-        "timezone": "Pacific, UTC-07:00",
-        "birthDate": "1989-09-09T05:15:00",
-        "availableForWork": false,
-        "bio": {
-            "lead": "Tech Lead / Principal Engineer with 19+ years building and running production systems across government, media, and technology. I set technical direction, design architecture from scratch, and stay accountable through the full delivery cycle — from the first design decision to the system running in production.",
-            "bullets": [
-                "10+ production systems shipped solo or as technical lead — architecture, backend, frontend, and infrastructure",
-                "Led engineering teams of 5–15 people across government, media, and enterprise software",
-                "Made the stack, architecture, and CI/CD calls that teams live with for years",
-                "Shipped in regulated, high-stakes environments: federal government platforms, high-traffic media, IoT hardware"
-            ]
-        }
+  "biography": {
+    "availableForWork": true,
+    "bio": {
+      "bullets": [
+        "Building AI-powered SaaS ventures under Belnasr Group including Qanoon.ai, Smart Clinic OS, and My World Network",
+        "Designing production multi-agent workflows with n8n, CrewAI, Ollama, Qdrant, and Supabase pgvector",
+        "Developing custom Model Context Protocol (MCP) bridges for Unity, Blender, and Figma automation",
+        "Crafting bilingual (Arabic/English) UI/UX design systems and interactive 3D web experiences"
+      ],
+      "lead": "AI Automation Specialist, UI/UX Designer, and Founder at Belnasr Group based in Giza, Egypt. I design clean user interfaces and build practical AI-powered SaaS products, multi-agent pipelines, and local-first automation tools."
     },
-    "contactLinks": [
-        {
-            "icon": "github",
-            "label": "GitHub",
-            "link": "https://github.com/miksrv"
-        },
-        {
-            "icon": "telegram",
-            "label": "Telegram",
-            "link": "https://t.me/miksoft"
-        },
-        {
-            "icon": "social",
-            "label": "Social",
-            "link": "https://facebook.com/miksoft.pro"
-        },
-        {
-            "icon": "linkedin",
-            "label": "LinkedIn",
-            "link": "https://www.linkedin.com/in/mikcatsvill/"
-        }
-    ],
-    "skills": [
-        {
-            "group": "Frontend Engineering",
-            "skills": [
-                {
-                    "name": "TypeScript",
-                    "level": 90
-                },
-                {
-                    "name": "React / Next.js",
-                    "level": 92
-                },
-                {
-                    "name": "Redux",
-                    "level": 85
-                },
-                {
-                    "name": "UI Architecture",
-                    "level": 88
-                }
-            ]
-        },
-        {
-            "group": "Backend & APIs",
-            "skills": [
-                {
-                    "name": "Node.js",
-                    "level": 80
-                },
-                {
-                    "name": "PHP / Laravel",
-                    "level": 85
-                },
-                {
-                    "name": "Python",
-                    "level": 70
-                },
-                {
-                    "name": "System Design",
-                    "level": 92
-                }
-            ]
-        },
-        {
-            "group": "Infrastructure & DevOps",
-            "skills": [
-                {
-                    "name": "Linux",
-                    "level": 90
-                },
-                {
-                    "name": "Docker",
-                    "level": 75
-                },
-                {
-                    "name": "CI/CD",
-                    "level": 90
-                },
-                {
-                    "name": "SQL & Databases",
-                    "level": 82
-                }
-            ]
-        },
-        {
-            "group": "AI & Automation",
-            "skills": [
-                {
-                    "name": "LLM Integration",
-                    "level": 75
-                },
-                {
-                    "name": "AI Features",
-                    "level": 72
-                },
-                {
-                    "name": "Prompt Engineering",
-                    "level": 70
-                },
-                {
-                    "name": "Workflow Automation",
-                    "level": 82
-                }
-            ]
-        }
-    ],
-    "projects": [
-        {
-            "image": "/images/observatory.webp",
-            "title": "Automated Home Observatory",
-            "link": "https://astro.miksoft.pro/",
-            "github": "https://github.com/miksrv/astronomy-portal",
-            "description": "Built a fully automated observatory from scratch, tying Raspberry Pi, Arduino, and Python together into one control system for remote telescope operation and image capture. The web layer handles real-time data streaming, user auth, and a celestial events calendar. Solo project — hardware interface, automation engine, backend API, and frontend all built and run by me."
-        },
-        {
-            "image": "/images/meteostation.webp",
-            "title": "IoT Weather Station",
-            "link": "https://meteo.miksoft.pro/",
-            "github": "https://github.com/miksrv/arduino-weather-station",
-            "description": "IoT system built in-house: custom Arduino firmware for multi-sensor data collection, a REST API serving live and historical readings, and a dashboard for visualization. Feeds into the observatory pipeline as a safety gate — imaging sessions pause automatically when conditions are bad."
-        },
-        {
-            "image": "/images/asteroid.webp",
-            "title": "Asteroid Proximity Tracker",
-            "link": "https://asteroid.miksoft.pro/",
-            "github": "https://github.com/miksrv/asteroid-monitoring",
-            "description": "Data platform pulling from NASA's NeoWS API to track near-Earth asteroid approaches. Surfaces close-approach windows, velocity, estimated diameter, and orbital paths as a live dashboard — turning raw orbital mechanics data into something readable."
-        },
-        {
-            "image": "/images/geometki.webp",
-            "title": "Geo-Discovery Platform",
-            "link": "https://geometki.com/",
-            "description": "Geo-discovery platform on a microservices architecture (Next.js, PHP, MySQL) with interactive map exploration, user-generated content, photo uploads, and a gamified reputation system. Designed the data model, defined the service boundaries, and built it end-to-end from schema to deployment."
-        },
-        {
-            "image": "/images/lookatstars.webp",
-            "title": "Astronomy Outreach Channel",
-            "link": "https://t.me/look_at_stars",
-            "description": "Science-accurate astronomy channel covering celestial events, astrophotography, and observational data for a growing audience. Run solo — editorial pipeline, production workflow, and community engagement — as a long-running side project outside of software."
-        },
-        {
-            "image": "/images/cubesat.webp",
-            "title": "CubeSat Sim",
-            "github": "https://github.com/miksrv/cubesat-sim",
-            "description": "Flight software stack for a real, physical CubeSat, not a simulation on paper. Five independent Python services — OBC, EPS, ADCS, Payload, COMMS — model each satellite subsystem, communicating exclusively over MQTT like a real spacecraft bus and coordinated by a mission-lifecycle state machine. Runs today on a Raspberry Pi inside a 3D-printed frame, wired to real sensors — battery gauge, IMU, GPS, camera — relaying telemetry to a companion cloud ground station over HTTP and LoRa."
-        },
-        {
-            "image": "/images/groundstation.webp",
-            "title": "CubeSat Ground Station",
-            "link": "https://cubesat.miksoft.pro/",
-            "github": "https://github.com/miksrv/cubesat-groundstation",
-            "description": "Cloud-side counterpart to CubeSat Sim: ingests telemetry POSTed every 30 seconds by the satellite's COMMS service, stores it in MySQL, and renders it as a widget-based mission-control dashboard — subsystem health, live telemetry graphs, a mission event log, and a 3D orbit/ground-track globe built with three.js. PHP/CodeIgniter 4 REST API on the backend, React/TypeScript frontend with Redux Toolkit (RTK Query) and Apache ECharts."
-        },
-        {
-            "image": "/images/tars.webp",
-            "title": "TARS — Telegram AI Bot",
-            "github": "https://github.com/miksrv/telegram-ai-bot",
-            "description": "Telegram AI bot for a Russian astronomy community, named after the AI from Interstellar. Runs a pluggable conversational engine (Groq or OpenAI, swappable via config) with per-user adaptive personality, unprompted proactive posting, and persistent memory in SQLite. Talks to two companion always-on services over MQTT — a CubeSat ground station for live satellite telemetry and photos, and a star-chart generator for on-demand night-sky maps — turning the bot into the shared front end for the whole CubeSat project."
-        },
-        {
-            "image": "/images/starmap.webp",
-            "title": "Starmap Service",
-            "github": "https://github.com/miksrv/starmap-service",
-            "description": "Always-on Python renderer that generates night-sky star charts on demand and serves them to the TARS Telegram bot over MQTT, keeping the heavy astronomical catalogs and matplotlib rendering out of the bot process so a crash there never takes it down. Loads star, deep-sky-object, constellation, and JPL ephemeris catalogs once at startup, then renders full-sky, galactic, zenith, horizon, and optic-view charts through a single queued worker, publishing its own online/offline status so the bot always knows whether charts are available."
-        },
-        {
-            "image": "/images/uikit.webp",
-            "title": "Simple React UI Kit",
-            "link": "https://miksrv.github.io/simple-react-ui-kit/",
-            "github": "https://github.com/miksrv/simple-react-ui-kit",
-            "description": "Open-source, fully typed React component library — 17 production-ready components (Button, Select, Table, DatePicker, Dialog, and more), documented in a live Storybook. Themeable via CSS variables, accessible by default, and kept lightweight with React/dayjs as peer dependencies. Published on npm with CI-enforced linting, tests, and SonarCloud gates; powers the IoT Weather Station dashboard above."
-        }
-    ],
-    "experience": [
-        {
-            "period": ["09/01/2021"],
-            "role": "Lead Software Engineer",
-            "duties": "Technical lead for a large-scale React/TypeScript application, setting architecture and engineering standards for a distributed team. Designed the component architecture now used org-wide. Took automated test coverage from near-zero to 85%+ (unit, integration, visual regression) with Jest, Playwright, and RTL. Built the CI/CD pipeline with SonarQube quality gates, replacing manual regression testing and shortening time-to-merge. Added API simulation tooling and a dedicated test environment that cut frontend iteration time. Coordinate with UI/UX, backend, and QA leads on component and API contracts, and run regular code reviews to keep quality consistent across the team.",
-            "skills": [
-                {
-                    "area": "Frontend",
-                    "stack": ["JavaScript", "TypeScript", "React", "Redux", "SASS", "TailwindCSS", "Storybook"]
-                },
-                {
-                    "area": "Backend",
-                    "stack": ["RestAPI", "Go", "PostgreSQL"]
-                },
-                {
-                    "area": "Testing",
-                    "stack": ["Playwright", "Jest", "RTL"]
-                },
-                {
-                    "area": "Infrastructure",
-                    "stack": ["Docker", "Git", "Jenkins", "SonarQube", "Linux", "GitHubActions"]
-                }
-            ]
-        },
-        {
-            "period": ["03/01/2018", "09/01/2024"],
-            "role": "Lead Software Engineer",
-            "duties": "Part-time, concurrent engagement alongside the Lead Software Engineer role above. Ran the full technical lifecycle for a portfolio of high-traffic WordPress platforms serving multiple media organizations under strict performance SLAs. Built custom PHP modules and MySQL schema changes to keep the sites reliable under peak load. Managed the VPS infrastructure stack — provisioning, security hardening, patch cadence, and disaster recovery. Built SEO tooling and social distribution integrations that grew audience reach across platforms. Designed custom themes balancing editorial UX with page performance. Sole point of contact for infrastructure and application issues across the portfolio.",
-            "skills": [
-                {
-                    "area": "Frontend",
-                    "stack": ["JavaScript", "jQuery", "TypeScript", "HTML", "CSS"]
-                },
-                {
-                    "area": "Backend",
-                    "stack": ["PHP", "MySQL"]
-                },
-                {
-                    "area": "Infrastructure",
-                    "stack": ["Linux"]
-                },
-                {
-                    "area": "CMS",
-                    "stack": ["WordPress"]
-                }
-            ]
-        },
-        {
-            "period": ["07/01/2021", "11/01/2022"],
-            "role": "Senior Frontend Developer",
-            "duties": "Contract role, concurrent with the Lead Software Engineer position above. Built a centralized QA portal giving engineering leadership visibility across 36 microservices for the first time. Built a Bitbucket integration that automated project data extraction, replacing a manual process. Wrote automated UI test suites for 36+ microservices from scratch using React Testing Library, Jest, and Playwright. Built a microservice for real-time test telemetry and an Allure aggregation plugin consolidating quality metrics into one dashboard. Extended CI/CD pipelines org-wide with quality gates and coverage thresholds. Led code review standards and contributed to accessibility testing practices.",
-            "skills": [
-                {
-                    "area": "Frontend",
-                    "stack": ["JavaScript", "TypeScript", "React", "Redux", "SASS", "SemanticUI"]
-                },
-                {
-                    "area": "Backend",
-                    "stack": ["RestAPI"]
-                },
-                {
-                    "area": "Testing",
-                    "stack": ["Playwright", "Jest", "RTL"]
-                },
-                {
-                    "area": "Infrastructure",
-                    "stack": ["Git", "Jenkins", "Linux"]
-                }
-            ]
-        },
-        {
-            "period": ["08/01/2016", "07/01/2021"],
-            "role": "Engineering Team Lead",
-            "duties": "Led a cross-functional engineering team building systems for federal and regional government under strict compliance requirements. Built a payment integration with state banking infrastructure for a federal cashback program used by millions of citizens at launch. Built a COVID-19 monitoring and compliance system for the Orenburg region, integrated with federal APIs and driving real-time SMS notifications at regional scale. Took a citizen-government issue reporting portal from zero to production; it became the primary channel for municipal reporting in the region. Designed microservice infrastructure for e-document integration and regulatory compliance. Set technical direction across several concurrent government contracts, running delivery via Agile/Scrum while managing engineers, QA, and external stakeholders.",
-            "skills": [
-                {
-                    "area": "Frontend",
-                    "stack": ["JavaScript", "TypeScript", "React", "Redux", "CSS", "HTML", "SemanticUI"]
-                },
-                {
-                    "area": "Backend",
-                    "stack": ["RestAPI", "PHP", "MySQL", "PostgreSQL", "Python", "CodeIgniter"]
-                },
-                {
-                    "area": "Infrastructure",
-                    "stack": ["Git", "Docker", "Jenkins", "Linux"]
-                }
-            ]
-        },
-        {
-            "period": ["04/01/2015", "08/01/2016"],
-            "role": "Full-Stack Developer",
-            "duties": "Built a distributed news aggregation platform with a high-throughput database layer to ingest and serve content from multiple live feeds under sustained load, including the UI and a banner ad integration API. Designed distributed schemas for high-load ingestion. Built APIs for telecom payment processing and a full billing system with accounting, subscriber management, and payment statistics dashboards. Set up CI/CD pipelines and backup infrastructure across all project environments. Wrote system documentation for administrators and solution architects.",
-            "skills": [
-                {
-                    "area": "Frontend",
-                    "stack": ["JavaScript", "jQuery", "CSS", "HTML"]
-                },
-                {
-                    "area": "Backend",
-                    "stack": ["RestAPI", "PHP", "MySQL"]
-                },
-                {
-                    "area": "Infrastructure",
-                    "stack": ["Git", "Linux"]
-                },
-                {
-                    "area": "CMS",
-                    "stack": ["Drupal", "Joomla", "WordPress"]
-                }
-            ]
-        },
-        {
-            "period": ["10/01/2013", "04/01/2015"],
-            "role": "Full-Stack Developer",
-            "duties": "Designed the PostgreSQL spatial database for a production GIS system, optimized for large-scale spatial queries. Built the core GIS application in PHP/Yii and the mapping subsystem in Delphi with a JavaScript/jQuery frontend. Led the migration from a monolith to microservices, enabling independent deployment and better scalability. Implemented role-based access control. Owned deployment on client infrastructure and wrote developer and end-user documentation.",
-            "skills": [
-                {
-                    "area": "Frontend",
-                    "stack": ["JavaScript", "jQuery", "CSS", "HTML"]
-                },
-                {
-                    "area": "Backend",
-                    "stack": ["RestAPI", "PHP", "Yii", "MySQL", "PostgreSQL", "Delphi"]
-                },
-                {
-                    "area": "Infrastructure",
-                    "stack": ["Git", "Linux"]
-                }
-            ]
-        },
-        {
-            "period": ["07/01/2011", "06/01/2012"],
-            "role": "Full-Stack Developer",
-            "duties": "Built a custom CMS from scratch in PHP/Laravel, including the admin interface, a PostgreSQL data layer, and a modular extension system for news, articles, and user management. Delivered client websites on the platform and built third-party integrations for hotel and flight booking services. Prototyped client MVPs under tight deadlines and provided post-launch technical support.",
-            "skills": [
-                {
-                    "area": "Frontend",
-                    "stack": ["JavaScript", "jQuery", "CSS", "HTML", "Bootstrap"]
-                },
-                {
-                    "area": "Backend",
-                    "stack": ["PHP", "MySQL"]
-                },
-                {
-                    "area": "Infrastructure",
-                    "stack": ["Git", "Linux"]
-                }
-            ]
-        },
-        {
-            "period": ["10/01/2008", "07/01/2011"],
-            "role": "Systems & Network Engineer",
-            "duties": "Designed and deployed LAN infrastructure for residential and commercial clients, from cable and fiber splicing to switch configuration and Linux server administration. Managed subscriber servers with a focus on uptime, security hardening, and incident response. Installed alarm and video surveillance systems. Built a custom billing system in Delphi that automated invoicing and payment reconciliation — a self-initiated project that replaced a fully manual process.",
-            "skills": [
-                {
-                    "area": "Backend",
-                    "stack": ["PHP", "MySQL"]
-                },
-                {
-                    "area": "Infrastructure",
-                    "stack": ["Git", "Linux", "CentOS"]
-                }
-            ]
-        },
-        {
-            "period": ["06/01/2005", "12/01/2007"],
-            "role": "Hardware & Systems Technician",
-            "duties": "Assembled, configured, and maintained desktop systems and office equipment for commercial clients. Installed LAN cabling and configured network switches for performance and traffic management. Built a custom billing application in Delphi on my own initiative — my first real software project, and the reason I moved into engineering full-time.",
-            "skills": []
-        }
-    ],
-    "seo": {
-        "index": {
-            "title": "Misha — Principal Engineer · Software Architect · Tech Lead",
-            "description": "Tech Lead and Principal-level engineer with 19+ years of production experience across government, media, and technology. I set technical direction, design systems from scratch, and ship across frontend, backend, and infrastructure."
-        },
-        "activity": {
-            "title": "Work Activity",
-            "description": "Real-time work activity: contributions, repositories, languages, and commit history. Open source involvement and coding patterns visualized."
-        },
-        "skills": {
-            "title": "Technical Skills",
-            "description": "19+ years shipping production systems across government, media, and tech — full-stack engineering, distributed system design, DevOps, and applied AI integration.",
-            "skillsIntro": "These are measured by systems shipped and teams unblocked, not years accumulated. A candid read on where I operate at full capacity: architecture decisions, full-stack delivery, and the complete engineering lifecycle."
-        },
-        "experience": {
-            "title": "Engineering Experience",
-            "description": "19+ years of technical leadership across government, media, and technology — from greenfield architecture to production, across 9 roles in 3 industries."
-        },
-        "projects": {
-            "title": "Independent Projects",
-            "description": "Projects conceived, built, and operated end-to-end on my own — from embedded IoT hardware and satellite flight software to cloud platforms and web services. Each one is real and running, not a tutorial clone: I own every layer, from hardware interfacing and firmware to backend architecture and the frontend, and every trade-off in between."
-        }
+    "birthDate": "2008-03-05T00:00:00",
+    "location": "Giza, Egypt",
+    "name": "Mohamed Nasser",
+    "timezone": "Cairo, UTC+02:00",
+    "title": "AI Automation Specialist · UI/UX Designer · SaaS Builder"
+  },
+  "contactLinks": [
+    {
+      "icon": "github",
+      "label": "GitHub",
+      "link": "https://github.com/mohmaednassi455-droid"
     }
+  ],
+  "skills": [
+    {
+      "group": "AI & Automation",
+      "skills": [
+        { "level": 92, "name": "n8n Workflow Automation" },
+        { "level": 88, "name": "AI Agents & CrewAI" },
+        { "level": 86, "name": "MCP Servers & Tooling" },
+        { "level": 85, "name": "RAG (Qdrant / pgvector)" }
+      ]
+    },
+    {
+      "group": "UI/UX & 3D Design",
+      "skills": [
+        { "level": 92, "name": "Figma & Design Systems" },
+        { "level": 88, "name": "Adobe Photoshop & Illustrator" },
+        { "level": 80, "name": "Blender 3D" },
+        { "level": 78, "name": "Unity (C#)" }
+      ]
+    },
+    {
+      "group": "Web & App Development",
+      "skills": [
+        { "level": 86, "name": "JavaScript / TypeScript" },
+        { "level": 84, "name": "Python" },
+        { "level": 82, "name": "React / Next.js" },
+        { "level": 80, "name": "Three.js & WebGL" }
+      ]
+    },
+    {
+      "group": "Infrastructure & Data",
+      "skills": [
+        { "level": 84, "name": "Supabase & PostgreSQL" },
+        { "level": 82, "name": "Ollama (Local LLMs)" },
+        { "level": 78, "name": "Docker & Self-Hosting" },
+        { "level": 80, "name": "Stripe & REST APIs" }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "description": "Production-ready n8n workflow blueprints combining AI Agents, RAG pipelines (Qdrant and Supabase pgvector), local LLMs via Ollama, and webhook automation for clinics, legal tech, and content operations.",
+      "github": "https://github.com/mohmaednassi455-droid/n8n-ai-automation-kit",
+      "image": "",
+      "link": "https://github.com/mohmaednassi455-droid/n8n-ai-automation-kit",
+      "title": "n8n AI Automation Kit"
+    },
+    {
+      "description": "AI-powered LegalTech SaaS initiative under Belnasr Group focused on German legal document intelligence, regulatory retrieval, and compliance workflows built on structured statutory datasets.",
+      "github": "https://github.com/mohmaednassi455-droid/gesetze",
+      "image": "",
+      "link": "https://github.com/mohmaednassi455-droid/gesetze",
+      "title": "Qanoon.ai — LegalTech SaaS"
+    },
+    {
+      "description": "Customized fork of the MIT-licensed local AI vision app powered by Cactus Mirage and Ollama, featuring bilingual Arabic/English RTL UI, real-time camera/screen analysis, OCR, and video timeline export.",
+      "github": "https://github.com/mohmaednassi455-droid/mirage-lens",
+      "image": "",
+      "link": "https://github.com/mohmaednassi455-droid/mirage-lens",
+      "title": "Mirage Lens — Local AI Vision"
+    },
+    {
+      "description": "Clinic operations, inventory tracking, and analytics SaaS concept designed for MENA healthcare clinics, integrating automated patient intake and AI-assisted scheduling.",
+      "github": "https://github.com/mohmaednassi455-droid",
+      "image": "",
+      "link": "https://github.com/mohmaednassi455-droid",
+      "title": "Smart Clinic OS"
+    },
+    {
+      "description": "Offline-capable 3D browser driving game set along Alexandria's Corniche, built with Three.js featuring procedural vehicles, custom Web Audio sound effects, and desktop launcher packaging.",
+      "github": "https://github.com/mohmaednassi455-droid",
+      "image": "",
+      "link": "https://github.com/mohmaednassi455-droid",
+      "title": "Alexandria Coast Run (3D Web Game)"
+    }
+  ],
+  "experience": [
+    {
+      "duties": "Leading product vision, UI/UX design, and AI automation architecture across Belnasr Group ventures including Qanoon.ai, Smart Clinic OS, and My World Network. Building custom MCP integrations (Unity, Blender, Figma), multi-agent workflows in n8n and CrewAI, and responsive web prototypes.",
+      "period": [
+        "01/01/2025"
+      ],
+      "role": "Founder · AI Automation & UI/UX Designer — Belnasr Group",
+      "skills": [
+        { "area": "AI & Automation", "stack": ["Python", "n8n", "CrewAI", "Ollama", "MCP", "Qdrant"] },
+        { "area": "Design", "stack": ["Figma", "Photoshop", "Illustrator", "Blender"] },
+        { "area": "Web", "stack": ["JavaScript", "Node.js", "Next.js", "Three.js", "Supabase"] }
+      ]
+    },
+    {
+      "duties": "Designing brand-consistent social media visuals, product campaigns, and managing digital community engagement for AFCO Egypt's agricultural and chemical product lines, alongside official graphic design work for Cairo University.",
+      "period": [
+        "01/01/2024"
+      ],
+      "role": "Graphic Designer & Social Media Moderator — AFCO Egypt & Freelance",
+      "skills": [
+        { "area": "Design", "stack": ["Photoshop", "Illustrator", "Figma", "BrandGuidelines"] },
+        { "area": "Content", "stack": ["SocialMedia", "ArabicCopywriting", "CampaignDesign"] }
+      ]
+    }
+  ],
+  "seo": {
+    "activity": {
+      "description": "GitHub contributions, open-source repositories, AI automation templates, and coding activity by Mohamed Nasser.",
+      "title": "Work Activity — Mohamed Nasser"
+    },
+    "experience": {
+      "description": "AI automation, UI/UX design, and SaaS product building experience by Mohamed Nasser (Belnasr Group).",
+      "title": "Experience — Mohamed Nasser"
+    },
+    "index": {
+      "description": "Portfolio of Mohamed Nasser — AI Automation Specialist, UI/UX Designer, and Founder at Belnasr Group building SaaS and agentic workflows.",
+      "title": "Mohamed Nasser — AI Automation & UI/UX Designer"
+    },
+    "projects": {
+      "description": "Featured AI automation workflows, LegalTech SaaS, local AI vision tools, and 3D web projects by Mohamed Nasser.",
+      "title": "Projects — Mohamed Nasser"
+    },
+    "skills": {
+      "description": "Technical stack across AI Automation (n8n, CrewAI, MCP, RAG), UI/UX Design (Figma, Blender), and Web Development (Python, TypeScript, Next.js).",
+      "skillsIntro": "Hands-on skills built through shipping real SaaS prototypes, local AI tools, custom MCP servers, and bilingual UI/UX design systems.",
+      "title": "Skills — Mohamed Nasser"
+    }
+  }
 }
